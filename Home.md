@@ -4,7 +4,7 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 
 ## Secciones de la documentación
 
-* [Descripción del problema](https://github.com/mjcarranza/Odissey-Radio/wiki/Descripci%C3%B3n-del-problema)
+* [Descripción del problema](https://github.com/mjcarranza/Bomber-TEC/wiki/Descripci%C3%B3n-del-problema)
 * [Administración del proyecto](https://github.com/mjcarranza/Odissey-Radio/wiki/Administraci%C3%B3n-del-proyecto)
 * [Diagrama de Clases](https://github.com/mjcarranza/Bomber-TEC/wiki/Diagrama-de-Clases)
 * [Descripción de las Estructuras de Datos](https://github.com/mjcarranza/Odissey-Radio/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas.)
