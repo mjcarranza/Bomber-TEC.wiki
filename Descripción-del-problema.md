@@ -4,3 +4,5 @@ El mapa como se mencionó anteriormente se compone de un laberinto con bloques d
 * Destruibles: Se pueden destruir por bombas.
 * No Destruibles: No se pueden destruir por bombas.
 ### Modos de juego
+## Modos de juego
+# Modos de juego
