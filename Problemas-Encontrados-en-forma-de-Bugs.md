@@ -1,1 +1,1 @@
-.
+No se encontraron bugs hasta la fase actual de desarrollo en el proyecto.
