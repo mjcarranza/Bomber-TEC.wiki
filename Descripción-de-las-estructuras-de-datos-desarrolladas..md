@@ -1,1 +1,1 @@
-Como estructura para el manejo de datos se implementó el uso del algoritmo de A* para la creación de la inteligencia artificial de cada uno de los enemigos del juego
+Como estructura para el manejo de datos se implementó el uso del algoritmo de A* para la creación de la inteligencia artificial de cada uno de los enemigos del juego, además de una lista en la que se guadan todos los enemigos y obstáculos que aparecen en el mapa de juego.
