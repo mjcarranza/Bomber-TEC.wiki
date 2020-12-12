@@ -1,1 +1,1 @@
-.
+Como estructura para el manejo de datos se implementó el uso del algoritmo de A* para la creación de la inteligencia artificial de cada uno de los enemigos del juego
